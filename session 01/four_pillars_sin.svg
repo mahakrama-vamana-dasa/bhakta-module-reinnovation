@@ -1,0 +1,25 @@
+<svg width="600" height="300" viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="300" fill="#2d3748" rx="20"/>
+  
+  <!-- Roof -->
+  <rect x="50" y="40" width="500" height="40" fill="#1a202c" rx="5"/>
+  <text x="300" y="65" fill="#f56565" font-family="sans-serif" font-size="14" text-anchor="middle" font-weight="bold">THE BURDEN OF SAṀSĀRA</text>
+  
+  <!-- Pillars -->
+  <g fill="#4a5568">
+    <rect x="80" y="80" width="80" height="180" rx="5" />
+    <rect x="200" y="80" width="80" height="180" rx="5" />
+    <rect x="320" y="80" width="80" height="180" rx="5" />
+    <rect x="440" y="80" width="80" height="180" rx="5" />
+  </g>
+  
+  <!-- Labels -->
+  <g fill="#e2e8f0" font-family="sans-serif" font-size="10" text-anchor="middle">
+    <text x="120" y="170" transform="rotate(-90 120,170)">ILLICIT SEX</text>
+    <text x="240" y="170" transform="rotate(-90 240,170)">MEAT EATING</text>
+    <text x="360" y="170" transform="rotate(-90 360,170)">INTOXICATION</text>
+    <text x="480" y="170" transform="rotate(-90 480,170)">GAMBLING</text>
+  </g>
+  
+  <text x="300" y="285" fill="#718096" font-family="sans-serif" font-size="12" text-anchor="middle" font-style="italic">The 4 Pillars of Sinful Life</text>
+</svg>
